@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [master]
 
 jobs:
   build-and-deploy:
@@ -15,7 +15,7 @@ jobs:
           bun-version: latest
       
       - run: bun install
-      
+
       - run: bun run build.ts
       
       - uses: peaceiris/actions-gh-pages@v3
